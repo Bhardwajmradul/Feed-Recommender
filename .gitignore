@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific exclusions
+data/
+models/
+mlruns/
+.env
+.venv/
+.DS_Store
