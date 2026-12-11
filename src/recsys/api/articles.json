@@ -1,0 +1,14 @@
+[
+    {"news_id": "N101", "title": "New AI breakthrough", "category": "technology", "clicks": 950},
+    {"news_id": "N102", "title": "India wins cricket series", "category": "sports", "clicks": 850},
+    {"news_id": "N103", "title": "Stock market rises", "category": "finance", "clicks": 720},
+    {"news_id": "N104", "title": "New space mission", "category": "science", "clicks": 680},
+    {"news_id": "N105", "title": "Advances in robotics", "category": "technology", "clicks": 610},
+    {"news_id": "N106", "title": "Football championship", "category": "sports", "clicks": 590},
+    {"news_id": "N107", "title": "Benefits of exercise", "category": "health", "clicks": 520},
+    {"news_id": "N108", "title": "Global economic outlook", "category": "finance", "clicks": 480},
+    {"news_id": "N109", "title": "New climate research", "category": "science", "clicks": 420},
+    {"news_id": "N110", "title": "Python programming trends", "category": "technology", "clicks": 380},
+    {"news_id": "N111", "title": "Healthy eating habits", "category": "health", "clicks": 340},
+    {"news_id": "N112", "title": "Travel destinations", "category": "travel", "clicks": 290}
+]
