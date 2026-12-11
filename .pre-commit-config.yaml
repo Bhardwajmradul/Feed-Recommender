@@ -12,6 +12,7 @@ repos:
         entry: uv run --locked ruff format
         language: system
         types: [python]
+        
       - id: pytest
         name: run test
         entry: uv run --locked pytest
